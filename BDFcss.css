@@ -1,0 +1,49 @@
+* {
+   font-family: "arial";
+}
+header {
+    position: fixed;
+    background-color: #00aa00;
+    width: 10000px;
+    height: 100px;
+    margin: 0px;
+    display: block;
+    z-index: 100;
+}
+/* for flexbox */
+main {
+    position: absolute;
+    top: 11.25em;
+    background-color: #4e4f4d;
+    margin-left: auto;
+    margin-right: auto;
+    z-index: 1;
+    padding-left: 1em;
+    padding-right: 1em;
+    padding-top: .1em;
+    padding-bottom: .2em;
+    width: 95%;
+  }
+  section {
+    background-color: #f1f1f1;
+    margin: 10px;
+    padding: 20px;
+    height: 290px;
+    width: 300px;
+    /* width: 100%; */
+    font-size: 20px;
+    /* height: 100%; */
+    overflow: auto;
+}
+.flexContainer {
+    display: flex;
+    flex-wrap: wrap;
+}
+a:link {
+    color: blue;
+    text-decoration: none;
+  }
+a:hover {
+    color: red;
+    text-decoration: underline;
+  }
